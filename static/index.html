@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Judge Platform</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Online Judge</h1>
+        <div id="user-info"></div>
+    </div>
+    <div class="nav">
+        <a href="#" onclick="showContests()">Contests</a>
+        <a href="#" onclick="showCreateContest()" id="create-link" style="display:none;">Create Contest</a>
+    </div>
+    <div class="container">
+        <div id="auth-form" style="display:none;">
+            <h2>Login / Register</h2>
+            <input type="text" id="username" placeholder="Username"><br>
+            <input type="password" id="password" placeholder="Password"><br>
+            <button onclick="login()">Login</button>
+            <button onclick="register()">Register</button>
+        </div>
+        <div id="content"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
